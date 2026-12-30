@@ -49,8 +49,18 @@ Starting with quantitative neuroimaging and expanding across MRI modalities, our
 
 ## Recognition & Milestones
 
+- **Republic of Türkiye Ministry of Industry and Technology (Dec 2026)** — Awarded the official **Technostartup Badge (Teknogirişim Rozeti)**.
 - **TÜBİTAK 1812 BiGG Investment Program (2026)** — Awarded the **Seal of Excellence** and qualified for investment under the 2026-1 call.
 - **HealthTech Pre-Incubation Programme Demo Day (2026)** — **1st Prize Winner**, organized in collaboration with Teknopol Istanbul and Entertech Istanbul Technopark.
+- **Teknopark Istanbul HASAT 2026** — Selected among the **Top 7 Finalists** in Biotechnology, Health, and Sustainability.
+
+---
+
+## Leadership
+
+- **Tuğba Günaydın** — *Founder & CEO* · [LinkedIn](https://www.linkedin.com/in/tugbagunaydin/)
+- **Goker Cebeci, PhD** — *Co-Founder & CTO* · [GitHub (`@gokerDEV`)](https://github.com/gokerDEV) · [goker.dev](https://goker.dev) · [LinkedIn](https://www.linkedin.com/in/gokercebeci/)
+- **Elif Ermiş** — *Co-Founder & CPO* · [LinkedIn](https://www.linkedin.com/in/elifermiss/)
 
 ---
 
