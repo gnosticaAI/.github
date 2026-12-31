@@ -35,8 +35,9 @@ Starting with quantitative neuroimaging and expanding across MRI modalities, our
 | :--- | :--- | :--- | :--- |
 | **HippoFast RUO** | **Active** *(Phase 1)* | Automated 3D MRI hippocampal segmentation and volumetric analysis engineered for academic laboratories, biotechnology, and pharmaceutical R&D. Delivers millimetric precision and high repeatability. | Encrypted Cloud Service (SaaS) & On-Premise Edge Hardware |
 | **HippoFast Clinical** | **In Development** *(Phase 2)* | Clinical volumetric analysis and structured reporting system *(pending regulatory clearance)* with automated background processing and direct institutional workflow integration. | Direct PACS Edge Integration & Secure Clinical Portal |
+| **[EasyNIfTI](https://github.com/gnosticaAI/easynifti)** | **Open Source · Free** *(Apache-2.0)* | Free, 100% offline desktop **DICOM to NIfTI** converter with automated metadata de-identification, full DICOM tag inspector, and built-in 3-plane NIfTI verification viewer. | macOS (Apple Silicon & Intel) & Windows |
 
-<sub><em>Disclaimer: HippoFast RUO is intended strictly for academic studies and research use only (RUO). It is not intended for clinical diagnosis, patient monitoring, or treatment decisions.</em></sub>
+<sub><em>Disclaimer: HippoFast RUO and EasyNIfTI are intended strictly for academic studies and research use only (RUO). They are not intended for clinical diagnosis, patient monitoring, or treatment decisions.</em></sub>
 
 ### Core Capabilities
 
@@ -45,22 +46,29 @@ Starting with quantitative neuroimaging and expanding across MRI modalities, our
 - **Privacy-First Architecture** — Mutual anonymization protocols, end-to-end encrypted transfers, and on-premise edge computing options for institutions keeping data in-house.
 - **24/7 Automated Processing** — Streamlined four-step service workflow from request creation and protocol approval to encrypted upload and structured reporting.
 
+### Open Source — EasyNIfTI (DICOM to NIfTI)
+
+**[EasyNIfTI](https://github.com/gnosticaAI/easynifti)** is our free, open-source (**Apache-2.0**), offline-first desktop application for converting **DICOM** imaging series to **NIfTI** (`.nii` / `.nii.gz`) with batch metadata de-identification and instant 3-plane preview — built for medical and neuroscience researchers with zero cloud uploads and zero CLI setup.
+
+- **Repository:** [github.com/gnosticaAI/easynifti](https://github.com/gnosticaAI/easynifti)
+- **Free Installers (macOS & Windows):** [GitHub Releases](https://github.com/gnosticaAI/easynifti/releases)
+
 ---
 
 ## Recognition & Milestones
 
-- **Republic of Türkiye Ministry of Industry and Technology (Dec 2026)** — Awarded the official **Technostartup Badge (Teknogirişim Rozeti)**.
-- **TÜBİTAK 1812 BiGG Investment Program (2026)** — Awarded the **Seal of Excellence** and qualified for investment under the 2026-1 call.
-- **HealthTech Pre-Incubation Programme Demo Day (2026)** — **1st Prize Winner**, organized in collaboration with Teknopol Istanbul and Entertech Istanbul Technopark.
-- **Teknopark Istanbul HASAT 2026** — Selected among the **Top 7 Finalists** in Biotechnology, Health, and Sustainability.
+- **Republic of Türkiye Ministry of Industry and Technology (Dec 2026)** — Awarded the official **Technostartup Badge (Teknogirişim Rozeti)** *(Certificate No: `2026-2766`)* · [Read more](https://gnostica.ai/posts/technostartup-badge)
+- **Teknopark Istanbul HASAT 2026 (Dec 2026)** — Selected among the **Top 7 Finalists** in Biotechnology, Health, and Sustainability · [Read more](https://gnostica.ai/posts/hasat-2026-finalist)
+- **TÜBİTAK 1812 BiGG Investment Program (Oct 2026)** — Awarded the **Seal of Excellence** and qualified for investment under the 2026-1 call · [Read more](https://gnostica.ai/posts/tubitak-bigg-seal-of-excellence)
+- **HealthTech Pre-Incubation Programme Demo Day (Jun 2026)** — **1st Prize Winner**, organized in collaboration with Teknopol Istanbul and Entertech Istanbul Technopark · [Read more](https://gnostica.ai/posts/hippofast-healthtech-demo-day-first-prize)
 
 ---
 
 ## Leadership
 
-- **Tuğba Günaydın** — *Founder & CEO* · [LinkedIn](https://www.linkedin.com/in/tugbagunaydin/)
-- **Goker Cebeci, PhD** — *Co-Founder & CTO* · [GitHub (`@gokerDEV`)](https://github.com/gokerDEV) · [goker.dev](https://goker.dev) · [LinkedIn](https://www.linkedin.com/in/gokercebeci/)
-- **Elif Ermiş** — *Co-Founder & CPO* · [LinkedIn](https://www.linkedin.com/in/elifermiss/)
+- **Tugba Gunaydin, PhD** — *Founder & CEO* · [GitHub (`@tugba-gunaydin`)](https://github.com/tugba-gunaydin) · [ORCID](https://orcid.org/0000-0002-4446-3715) · [LinkedIn](https://www.linkedin.com/in/tugbagunaydin/)
+- **Goker Cebeci, PhD** — *Co-Founder & CTO* · [GitHub (`@gokerDEV`)](https://github.com/gokerDEV) · [ORCID](https://orcid.org/0000-0002-1853-6538) · [goker.dev](https://goker.dev) · [LinkedIn](https://www.linkedin.com/in/gokercebeci/)
+- **Elif Ermis** — *Co-Founder & CPO* · [GitHub (`@elfrms`)](https://github.com/elfrms) · [LinkedIn](https://www.linkedin.com/in/elifermiss/)
 
 ---
 
@@ -68,9 +76,10 @@ Starting with quantitative neuroimaging and expanding across MRI modalities, our
 
 We partner with academic research groups, clinical investigators, biotechnology teams, and healthcare institutions.
 
-- **Website:** [gnostica.ai](https://gnostica.ai)
+- **Website:** [gnostica.ai](https://gnostica.ai) · [News & Updates](https://gnostica.ai/posts)
 - **Email:** [info@gnostica.ai](mailto:info@gnostica.ai)
-- **Updates & Publications:** [gnosticaAI.substack.com](https://gnosticaAI.substack.com/) · [LinkedIn](https://www.linkedin.com/company/gnosticaAI) · [X (@gnosticaAI)](https://x.com/gnosticaAI) · [Instagram](https://www.instagram.com/gnosticaAI)
+- **Legal Entity:** GNOSTICA YAZILIM A.Ş. — Istanbul Teknokent, Avcilar / Istanbul, Türkiye
+- **Social:** [LinkedIn](https://www.linkedin.com/company/gnosticaAI) · [X (@gnosticaAI)](https://x.com/gnosticaAI) · [YouTube](https://www.youtube.com/@GnosticaAI) · [Instagram](https://www.instagram.com/gnosticaAI)
 
 ---
 
